@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Bhawna Verma</title>
+<meta name="description" content="Academic website of Dr. Bhawna Verma, Institute Research Fellow at IIT Mandi: control theory, discrete-time dynamical systems, publications, teaching and awards.">
+<meta property="og:title" content="Dr. Bhawna Verma">
+<meta property="og:description" content="Control theory and discrete-time dynamical systems, IIT Mandi">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141c);--ink:light-dark(#1a2230,#e9eef6);--soft:light-dark(#535e6f,#a9b5c7);--rose:light-dark(#2b5c9e,#8fb8ee);--pale:light-dark(#f1f3f6,#18202c);--line:light-dark(#d3dae4,#344155);--deep:light-dark(#1f3f6e,#162d50);--sun:#f2c14e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px);color:var(--rose)}h3{font-size:20px;line-height:1.3;text-wrap:pretty}
+p{margin:0;max-width:66ch}ul,ol{list-style:none;margin:0;padding:0}a{color:var(--rose);text-underline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.pale{background:var(--pale)}.soft{color:var(--soft)}
+button{font:500 15px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:linear-gradient(90deg,color-mix(in srgb,var(--deep) 84%,transparent),color-mix(in srgb,var(--deep) 74%,transparent)),url(campus.jpg) 50% 60%/cover var(--deep);color:#fff;padding:0 max(5vw,16px) clamp(24px,3vw,40px)}
+header>*{max-width:1240px;margin-inline:auto}
+nav{display:flex;gap:6px 24px;overflow-x:auto;scrollbar-width:none}nav a{flex:none;color:#fff;text-decoration:none;font-size:15px;line-height:52px}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,64px);align-items:center;padding-top:clamp(8px,2vw,28px)}
+h1{font-size:clamp(38px,5.4vw,52px)}
+.lead{font:400 clamp(19px,2vw,23px)/1.4 "STIX Two Text",Georgia,serif;margin:18px 0}
+.who{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center}.who img{width:136px;height:136px;border-radius:50%;object-fit:cover;flex:none}.who h1{flex:1 1 200px}.links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:6px}.links a{line-height:44px}
+.hero a{color:#fff}.hero .at{color:#dce7f6;margin-bottom:18px}
+figure{margin:0}#net{display:block;width:100%;height:clamp(300px,40vw,480px);font:500 14px Figtree,system-ui,sans-serif}
+#net .t{cursor:grab;touch-action:none}#net .t:focus-visible{outline:none;stroke:#fff;stroke-width:4}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}.ctl label{flex:1 1 170px;display:flex;align-items:center;gap:10px;font-size:15px;font-variant-numeric:tabular-nums}
+.ctl input{flex:1;height:44px;margin:0;accent-color:var(--sun)}
+figcaption{font-size:14.5px;line-height:1.45;color:#dce7f6;margin-top:8px}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header id="top">
+<nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="#teaching">Teaching</a><a href="#events">Events</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div>
+<div class="who"><img src="photo.jpg" width="136" height="136" alt="Portrait of Bhawna Verma"><h1>Dr. Bhawna Verma</h1></div>
+<p class="at" style="margin-top:18px">Institute Research Fellow<br>School of Mathematical and Statistical Sciences<br>Indian Institute of Technology Mandi</p>
+<p><a href="mailto:bhawnaverma2204@gmail.com" style="overflow-wrap:anywhere">bhawnaverma2204@gmail.com</a></p>
+<p class="links"><a href="https://scholar.google.com/citations?user=NgAHXiMAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0009-0001-5118-8520">ORCID</a><a href="https://www.researchgate.net/profile/Bhawna-Verma-9">ResearchGate</a></p>
+</div>
+<figure><svg id="net" role="group" aria-label="Simulation: three leaders steer six followers to chosen targets in twelve steps"></svg>
+<div class="ctl"><button id="play">Replay</button><button id="mix">New targets</button><label for="step"><span id="k">Step 12</span><input id="step" type="range" min="0" max="12" step="1" value="12"></label></div>
+<figcaption>Drag a yellow ring. Three leaders recompute their moves so all six followers land in twelve steps, while the links keep switching. A simple illustration, not a result from the papers.</figcaption></figure>
+</div></header>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(24px,5vw,72px)}
+.res h3{font-size:clamp(27px,3.2vw,34px);line-height:1.15;color:var(--rose);margin-top:22px}.res .ints{margin-top:14px}
+.res blockquote{margin:14px 0;font:500 clamp(22px,2.6vw,29px)/1.3 "STIX Two Text",Georgia,serif}
+.ints li{font:500 clamp(19px,2vw,23px)/1.3 "STIX Two Text",Georgia,serif;padding:13px 0;border-bottom:1px solid var(--line)}.ints li:first-child{padding-top:4px}
+@media(max-width:640px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><h2>Research</h2><div class="res"><div>
+<h3>Thesis title</h3>
+<blockquote>Existence, Stability and Controllability of Discrete Dynamical Systems with Applications in Control and Networks</blockquote>
+<p class="soft">PhD thesis, supervised by Prof. Muslim Malik at IIT Mandi and defended on 22 October 2026.</p></div>
+<div><h3>Research interests</h3><ul class="ints"><li>Mathematical control theory</li><li>Discrete-time dynamical systems</li><li>Controllability, observability and stability</li><li>Switched, impulsive and hybrid systems</li><li>Networked and multi-agent systems</li><li>Nonlinear and delay difference equations</li><li>Event-triggered and sampled-data control</li></ul></div>
+</div></section>
+
+<style>
+#pubs{margin-top:28px}#pubs li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:6px 24px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+#pubs b{font:500 26px/1.1 "STIX Two Text",Georgia,serif;color:var(--rose)}#pubs p{margin-top:6px}#pubs em{font-style:italic}#pubs a{overflow-wrap:anywhere}
+#pubs button{color:var(--rose)}
+@media(max-width:640px){#pubs li{grid-template-columns:minmax(0,1fr)}#pubs button{justify-self:start;margin-top:6px}}
+</style>
+<section class="band pale" id="publications"><h2>Publications</h2>
+<ol id="pubs">
+<li><b>2026</b><div><h3>Controllability and structural controllability of discrete-time leader-follower switching descriptor linear systems</h3><p>Bhawna Verma, Muslim Malik and Abdessamad Tridane</p><p class="soft"><em>IEEE Transactions on Automatic Control</em></p><p><a href="https://doi.org/10.1109/TAC.2026.3728356">doi.org/10.1109/TAC.2026.3728356</a></p></div></li>
+<li><b>2026</b><div><h3>Controllability and Hyers-Ulam stability results of implicit coupled fractional q-difference system of order α ∈ (1, 2)</h3><p>Bhawna Verma and Muslim Malik</p><p class="soft"><em>International Journal of Systems Science</em>, <span>1-16</span></p><p><a href="https://doi.org/10.1080/00207721.2026.2636787">doi.org/10.1080/00207721.2026.2636787</a></p></div></li>
+<li><b>2025</b><div><h3>Total controllability results of non-linear discrete-time control system with multiple delays and impulsive effects</h3><p>Bhawna Verma and Muslim Malik</p><p class="soft"><em>International Journal of General Systems</em>, <span>1-24</span></p><p><a href="https://doi.org/10.1080/03081079.2025.2560415">doi.org/10.1080/03081079.2025.2560415</a></p></div></li>
+<li><b>2024</b><div><h3>Controllability results of discrete boundary control system in Banach spaces</h3><p>Bhawna Verma and Muslim Malik</p><p class="soft"><em>Journal of Difference Equations and Applications</em>, <span>31(2), 169-187</span></p><p><a href="https://doi.org/10.1080/10236198.2024.2397577">doi.org/10.1080/10236198.2024.2397577</a></p></div></li>
+<li><b>2024</b><div><h3>Existence and controllability results of semilinear Sobolev type difference equation</h3><p>Bhawna Verma and Muslim Malik</p><p class="soft"><em>Mathematical Foundations of Computing</em>, <span>8(4), 563-574</span></p><p><a href="https://doi.org/10.3934/mfc.2024013">doi.org/10.3934/mfc.2024013</a></p></div></li>
+<li><b style="font-size:20px">Under review</b><div><h3>Event-triggered stabilization and positivity analysis of discrete-time switched impulsive delay system</h3><p>Bhawna Verma and Muslim Malik</p></div></li>
+</ol></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,3vw,48px);margin-top:28px}.edu li{border-top:3px solid var(--rose);padding-top:16px}.edu h3{font-size:24px;margin:4px 0 8px}
+@media(max-width:640px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="education"><h2>Education</h2>
+<ul class="edu"><li><span class="soft">Aug 2022 – Oct 2026</span><h3>PhD</h3><p>Indian Institute of Technology Mandi, Himachal Pradesh</p></li>
+<li><span class="soft">Aug 2020 – June 2022</span><h3>M.Sc. in Applied Mathematics</h3><p>Indian Institute of Technology Mandi. Gold medalist, 91.60%</p></li>
+<li><span class="soft">Aug 2017 – June 2020</span><h3>B.Sc. Honours in Mathematics</h3><p>Maharishi Dayanand University, Rohtak, Haryana. First division with distinction</p></li></ul>
+<p class="soft" style="margin-top:28px;max-width:1240px">Schooling: Shiksha Bharti Vidyalaya, Rohtak, under the Central Board of Secondary Education (high school 2015, intermediate 2017).</p></section>
+
+<style>
+#awards{background:var(--deep);color:#fff}#awards h2{color:#fff}
+.aw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(24px,5vw,72px);margin-top:26px}
+.aw li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;padding:13px 0;border-bottom:1px solid #ffffff4d}.aw li:first-child{padding-top:4px}.aw small{display:block;font-size:14.5px;color:#dce7f6}
+@media(max-width:640px){.aw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="awards"><h2>Awards and fellowships</h2><div class="aw">
+<ul><li><span>Gold Medal<small>M.Sc. Applied Mathematics, IIT Mandi</small></span><span>2022</span></li>
+<li><span>Foundation Day Award<small>Topper of the M.Sc. Applied Mathematics programme, IIT Mandi</small></span><span>2022</span></li>
+<li><span>Best Teaching Assistant Award<small>For IC114 Linear Algebra, IIT Mandi</small></span><span>2024</span></li></ul>
+<ul><li><span>Institute Research Fellow<small>Bright Scholar, early PhD completion, at least two first-author Q1 publications. IIT Mandi</small></span><span>2026 – present</span></li>
+<li><span>Senior Research Fellowship<small>IIT Mandi</small></span><span>2024 – 2026</span></li>
+<li><span>GATE, Mathematics<small>Conducted by IIT Kanpur</small></span><span>2023</span></li>
+<li><span>Junior Research Fellowship<small>IIT Mandi</small></span><span>2022 – 2024</span></li>
+<li><span>IIT-JAM, Mathematics<small>Conducted by IIT Kanpur</small></span><span>2020</span></li></ul></div></section>
+
+<style>
+.te{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(18px,2.4vw,36px);margin-top:28px}.te h3{font-size:24px;color:var(--rose);padding-bottom:10px;border-bottom:1px solid var(--line)}
+.te p{margin-top:14px;line-height:1.4}.te b{font-weight:600;display:block}.te small{font-size:14.5px;color:var(--soft);display:block;margin-top:3px}
+@media(max-width:860px){.te{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="teaching"><h2>Teaching</h2><p style="margin-top:14px">Teaching assistant at IIT Mandi in every semester of the PhD from August 2022 to June 2026.</p>
+<div class="te">
+<div><h3>2022–23</h3><p><b>Linear Algebra</b>MA512, M.Sc. Applied Mathematics<small>Aug 2022 – Jan 2023</small></p><p><b>M.Sc. project</b>MA582, M.Sc. Applied Mathematics<small>Feb – July 2023</small></p></div>
+<div><h3>2023–24</h3><p><b>Ordinary Differential Equation</b>MA513, M.Sc. Applied Mathematics<small>Aug – Dec 2023</small></p><p><b>Linear Algebra</b>IC114, B.Tech<small>Jan – June 2024</small></p></div>
+<div><h3>2024–25</h3><p><b>Ordinary Differential Equations</b>MA211, B.Tech Mathematics and Computing<small>Aug – Dec 2024</small></p><p><b>Ordinary Differential Equations</b>IC115, B.Tech<small>Jan – June 2025</small></p></div>
+<div><h3>2025–26</h3><p><b>Linear Algebra</b>MA512, M.Sc. Applied Mathematics<small>Aug – Dec 2025</small></p><p><b>Numerical Analysis</b>MA221, B.Tech Mathematics and Computing<small>Jan – June 2026</small></p></div></div></section>
+
+<style>
+.ev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(24px,5vw,72px);margin-top:28px}.ev h3{margin:3px 0 5px}
+@media(max-width:640px){.ev{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pale" id="events"><h2>Conferences and workshops</h2>
+<ul class="ev">
+<li><span class="soft">23 Feb – 6 Mar 2026</span><h3>MMTTP Programme</h3><p>Student coordinator. School of Mathematical and Statistical Sciences, IIT Mandi</p></li>
+<li><span class="soft">1–3 Aug 2025</span><h3>International Conference on Mathematical Modelling, Applied Analysis and Computation</h3><p>JECRC University, Jaipur</p></li>
+<li><span class="soft">7–11 Apr 2025</span><h3>GIAN course: Data Based Systems and Control</h3><p>School of Computing and Electrical Engineering, IIT Mandi</p></li>
+<li><span class="soft">2–6 Jan 2024</span><h3>International Conference on Mathematical Techniques and Applications</h3><p>With the Workshop on Scientific Computing, Modelling and Deep Learning. SRM Institute of Science and Technology, Chennai</p></li>
+<li><span class="soft">15–17 June 2023</span><h3>International Conference on Differential Equations and Control Problems (ICDECP23)</h3><p>Student coordinator. IIT Mandi</p></li>
+<li><span class="soft">29 May – 26 June 2023</span><h3>MTTS Programme</h3><p>Student coordinator. School of Mathematical and Statistical Sciences, IIT Mandi</p></li>
+<li><span class="soft">5–16 July 2021</span><h3>Vigyan Vidushi Programme in Mathematics</h3><p>School of Mathematics, TIFR</p></li>
+<li><span class="soft">27 May – 31 July 2021</span><h3>Summer internship: Hausdorff metric and fractals</h3><p>Department of Electronics and Communication, IIIT Allahabad, Prayagraj</p></li></ul></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px clamp(24px,5vw,72px)}.two h2{margin-bottom:20px}.two li{padding:12px 0;border-bottom:1px solid var(--line)}.two li b{font-weight:600;display:block}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);color:#fff}footer h2{color:#fff}footer a{color:#fff;overflow-wrap:anywhere}
+footer .mail{font:500 clamp(20px,3.2vw,34px)/1.3 "STIX Two Text",Georgia,serif;margin-block:20px 8px}
+</style>
+<section class="band"><div class="two"><div><h2>References</h2><ul>
+<li><b>Prof. Muslim Malik</b>School of Mathematical and Statistical Sciences, IIT Mandi</li>
+<li><b>Dr. Rishikesh Yadav</b>School of Mathematical and Statistical Sciences, IIT Mandi</li>
+<li><b>Dr. Vipin Kumar</b>Department of Mathematics and Computing, Dr. B. R. Ambedkar NIT Jalandhar</li></ul>
+<p class="soft" style="margin-top:14px">Contact details on request.</p></div>
+<div><h2>Skills</h2><ul><li><b>Mathematics and programming</b>MATLAB, LaTeX, Wolfram Mathematica, Python, C++</li><li><b>Systems and office</b>Linux, Windows, Microsoft Office</li><li><b>Languages</b>English, Hindi</li></ul></div></div></section>
+
+<footer class="band" id="contact"><h2>Contact</h2>
+<p class="mail"><a href="mailto:ud22003@students.iitmandi.ac.in">ud22003@students.iitmandi.ac.in</a><br><a href="mailto:bhawnaverma2204@gmail.com">bhawnaverma2204@gmail.com</a></p>
+<p>School of Mathematical and Statistical Sciences, Indian Institute of Technology Mandi, Kamand, Himachal Pradesh, India 175005</p>
+<p class="links" style="margin-top:14px"><a href="https://scholar.google.com/citations?user=NgAHXiMAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0009-0001-5118-8520">ORCID</a><a href="https://www.researchgate.net/profile/Bhawna-Verma-9">ResearchGate</a></p>
+<p style="margin-top:28px"><a href="#top">Back to top</a></p></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// BibTeX is built from the publication text above
+document.querySelectorAll('#pubs li').forEach(li=>{const a=li.querySelector('a');if(!a)return;const b=document.createElement('button');b.textContent='Copy BibTeX';li.append(b);
+b.onclick=async()=>{const y=li.querySelector('b').textContent,d=li.querySelector('span')?.textContent||'',v=d.match(/^(\d+)\((\d+)\), /),pg=d.replace(/^.*, /,'').replace('-','--'),t=li.querySelector('h3').textContent.replace('α ∈ (1, 2)','$\\alpha \\in (1,2)$').replace('q-difference','$q$-difference');
+const f={title:'{'+t+'}',author:li.querySelector('p').textContent.replace(', ',' and ').replace(/(\w+) (\w+)(?= and |$)/g,'$2, $1'),journal:li.querySelector('em').textContent,year:y,...(v?{volume:v[1],number:v[2]}:{}),...(pg?{pages:pg}:{}),doi:a.href.replace('https://doi.org/','')};
+const s='@article{verma'+y+t.split(' ').find(w=>!/^(Controllability|Existence|and|results|of|Total)$/.test(w)).toLowerCase().replace(/\W/g,'')+',\n'+Object.entries(f).map(([k,x])=>'  '+k+' = {'+x+'}').join(',\n')+'\n}';
+try{await navigator.clipboard.writeText(s);b.textContent='Copied'}catch{b.textContent='Copy blocked'}setTimeout(()=>b.textContent='Copy BibTeX',1800)}});
+
+// Leader-follower network x(k+1)=A x(k)+B u(k) with switching links; u is the minimum-energy input to the targets
+const F=6,N=12,h=.08,g=.8,I=[0,1,2,3,4,5],D=[0,1];
+const T=[{f:[[0,1],[2,3],[4,5]],l:[[0,0],[1,2],[2,4]]},{f:[[1,2],[3,4],[5,0]],l:[[0,1],[1,3],[2,5]]},{f:[[0,1],[2,3],[4,5],[1,2]],l:[[0,0],[1,3],[2,4]]}],sig=k=>Math.floor(k/2)%3;
+const mats=T.map(t=>{const A=I.map(i=>I.map(j=>+(i==j))),B=I.map(()=>[0,0,0]);for(const[i,j]of t.f){A[i][i]-=h;A[j][j]-=h;A[i][j]+=h;A[j][i]+=h}for(const[l,i]of t.l){A[i][i]-=g;B[i][l]+=g}return{A,B}});
+const mul=(a,b)=>a.map(r=>b[0].map((_,j)=>r.reduce((s,v,k)=>s+v*b[k][j],0)));
+const solve=(W,b)=>{const a=W.map((r,i)=>[...r,b[i]]);for(let c=0;c<F;c++){let p=c;for(let r=c;r<F;r++)if(Math.abs(a[r][c])>Math.abs(a[p][c]))p=r;[a[c],a[p]]=[a[p],a[c]];for(let r=0;r<F;r++)if(r!=c){const q=a[r][c]/a[c][c];for(let k=c;k<=F;k++)a[r][k]-=q*a[c][k]}}return a.map((r,i)=>r[F]/r[i])};
+let P=I.map(i=>I.map(j=>+(i==j)));const G=[];for(let k=N-1;k>=0;k--){const m=mats[sig(k)];G[k]=mul(P,m.B);P=mul(P,m.A)}
+const W=I.map(i=>I.map(j=>G.reduce((s,g)=>s+g[i].reduce((q,v,c)=>q+v*g[j][c],0),0)));
+const x0=[[-1.2,.5],[-.7,-.5],[-1,-.9],[.1,-1],[1.1,-.6],[.6,.9]];
+const hex=I.map(i=>[Math.cos(i*Math.PI/3)*.85,Math.sin(i*Math.PI/3)*.85]);
+const sets=[hex,I.map(i=>[-1.1+i*.44,(i%2?.35:-.35)]),I.map(i=>[Math.cos(i*Math.PI/3)*(i%2?.4:1),Math.sin(i*Math.PI/3)*(i%2?.4:1)]),I.map(i=>[(i%3-1)*.8,i<3?.45:-.45])];
+let si=0,goal=sets[0].map(p=>[...p]),X,U,t=N,raf=0,drag=-1,ex=1,ey=1;const svg=$('net');
+const plan=()=>{X=[x0];U=[];const lam=D.map(d=>{const f=mul(P,x0.map(p=>[p[d]]));return solve(W,goal.map((p,i)=>p[d]-f[i][0]))});
+for(let k=0;k<N;k++){const u=[0,1,2].map(c=>D.map(d=>G[k].reduce((s,r,i)=>s+r[c]*lam[d][i],0))),m=mats[sig(k)],x=X[k];U.push(u);X.push(I.map(i=>D.map(d=>m.A[i].reduce((s,v,j)=>s+v*x[j][d],0)+m.B[i].reduce((s,v,c)=>s+v*u[c][d],0))))}
+if(drag<0){ex=Math.max(1.3,...U.flat().map(p=>Math.abs(p[0])));ey=Math.max(1.15,...U.flat().map(p=>Math.abs(p[1])))}};
+const w=()=>svg.clientWidth,H=()=>svg.clientHeight,sx=()=>(w()/2-30)/ex,sy=()=>(H()/2-28)/ey;
+const pt=p=>[w()/2+p[0]*sx(),H()/2-p[1]*sy()],mix=(a,b,q)=>[a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q],n=p=>p.map(v=>v.toFixed(1));
+// rings are kept as live elements so a drag is never interrupted by a redraw
+svg.innerHTML='<g id="gg"></g>'+I.map(i=>`<circle class="t" tabindex="0" role="button" aria-label="Target ${i+1}, arrow keys move it" data-i="${i}" r="15" fill="#ffffff01" stroke="#f2c14e" stroke-width="2.5"/>`).join('')+'<g id="top2" pointer-events="none"></g>';
+const draw=()=>{const k=Math.min(N-1,Math.floor(t)),q=t-k,m=T[sig(k)],x=I.map(i=>pt(mix(X[k][i],X[k+1][i],q))),u=[0,1,2].map(c=>pt(mix(k?U[k-1][c]:U[0][c],U[k][c],Math.min(1,q*1.6))));
+let a='';for(const i of I){const tr=X.map(s=>n(pt(s[i])));a+=`<polyline points="${tr.join(' ')}" fill="none" stroke="#9dbce6" stroke-opacity=".55" stroke-width="1.5"/>`+tr.map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="2.4" fill="#c9dcf5"/>`).join('')}
+const ln=(p,r,c,z)=>`<line x1="${p[0]}" y1="${p[1]}" x2="${r[0]}" y2="${r[1]}" stroke="${c}" stroke-width="${z}"/>`;
+for(const[i,j]of m.f)a+=ln(x[i],x[j],'#fff',2);for(const[l,i]of m.l)a+=ln(u[l],x[i],'#f2c14e',2);
+$('gg').innerHTML=a;
+$('top2').innerHTML=x.map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="8" fill="#fff"/>`).join('')+u.map((c,i)=>`<rect x="${c[0]-9}" y="${c[1]-9}" width="18" height="18" rx="3" fill="#f2c14e"/>`+`<text x="${c[0]+(c[0]>w()-80?-15:15)}" y="${c[1]+5}" text-anchor="${c[0]>w()-80?'end':'start'}" fill="#f2c14e">${i?'':'leader'}</text>`).join('');
+svg.querySelectorAll('.t').forEach((c,i)=>{const g=pt(goal[i]);c.setAttribute('cx',g[0]);c.setAttribute('cy',g[1])});
+$('step').value=Math.floor(t);$('k').textContent='Step '+Math.floor(t)};
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const stop=()=>{cancelAnimationFrame(raf);raf=0;$('play').textContent='Replay'};
+const run=()=>{stop();if(still.matches){t=N;draw();return}$('play').textContent='Pause';let last=0;if(t>=N)t=0;const f=z=>{t=Math.min(N,t+(last?Math.min(60,z-last)/520:0));last=z;draw();if(t<N)raf=requestAnimationFrame(f);else stop()};raf=requestAnimationFrame(f)};
+$('play').onclick=()=>raf?stop():run();
+$('mix').onclick=()=>{si=(si+1)%sets.length;goal=sets[si].map(p=>[...p]);plan();t=0;run()};
+$('step').oninput=e=>{stop();t=+e.target.value;draw()};
+const lim=v=>Math.max(-1.15,Math.min(1.15,v));
+svg.addEventListener('pointerdown',e=>{const c=e.target.closest('.t');if(!c)return;stop();drag=+c.dataset.i;c.setPointerCapture(e.pointerId);t=N;draw()});
+svg.addEventListener('pointermove',e=>{if(drag<0)return;const r=svg.getBoundingClientRect();goal[drag]=[lim((e.clientX-r.left-w()/2)/sx()),lim((H()/2-e.clientY+r.top)/sy())];plan();draw()});
+const end=()=>{if(drag<0)return;drag=-1;plan();run()};svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
+svg.addEventListener('keydown',e=>{const c=e.target.closest('.t'),d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];if(!c||!d)return;e.preventDefault();stop();const g=goal[+c.dataset.i];g[0]=lim(g[0]+d[0]*.06);g[1]=lim(g[1]+d[1]*.06);t=N;plan();draw()});
+plan();t=5;draw();const ro=new ResizeObserver(draw);ro.observe(svg);if(!still.matches)run();
+}</script></body></html>
